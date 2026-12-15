@@ -1,0 +1,9 @@
+{
+  "name": "agent-search",
+  "displayName": "Agent Search",
+  "version": "0.1.0",
+  "description": "Job search for the trades: master resume interview, daily gap questions, morning leads, application drafts, weekly review. Everything lives in one folder of plain files you own.",
+  "author": {
+    "name": "Nice Ocean Co"
+  }
+}

@@ -1,0 +1,106 @@
+# Set up Agent Search
+
+About 20 minutes, then the 15-minute interview. You'll copy and paste three short prompts. That's it.
+
+**What you need**
+- A paid Claude plan: Pro, Max, Ultra, Team or Enterprise. Scheduled tasks don't run on the free plan.
+- The Claude desktop app (Mac or Windows), signed in.
+- A computer that's on, awake and has the Claude app open when the tasks run. The tasks read and write your folder, and Claude says a task with a folder "runs only while your computer is awake and Claude Desktop is open." If the computer was asleep, run the task by hand from **Scheduled** when you get to it.
+
+---
+
+## 1. Add the plugin
+
+Use **one** of these.
+
+**A. From the zip file** (what you got if someone sent you `agent-search.zip`)
+1. In the Claude app, open **Customize**, then **Plugins**.
+2. Select **Add**, then **Upload plugin**.
+3. Pick `agent-search.zip`. Don't unzip it.
+
+**B. From GitHub**
+1. In the Claude app, open **Customize**, then **Plugins**.
+2. Select **Add**, then **Add marketplace**.
+3. Type: `niceoceanco-charlie/agent-search-kit`
+4. If the box asks you to connect GitHub or install the Claude GitHub App, do that. (It asks when the repository is private.)
+5. Open **Discover**, select **Agent Search**, then **Add**.
+
+Either way, the plugin is saved to your Claude account, so it's there in Cowork and in chat.
+
+## 2. Make your folder
+
+1. On your computer, make a folder, for example **Documents/Agent Search**.
+2. In the Claude app, start a new **Cowork** task and pick that folder for it.
+3. Type: `set up agent search`
+
+Claude makes `master-resume.md`, `tracker.csv`, `gap-questions.md` and the folders `leads`, `applications` and `reviews`.
+
+## 3. Do the interview
+
+In the same task, type: `start my interview`
+
+Claude asks 14 questions about your trade, one at a time: your work history, the work you're proudest of, tools and machines, cards like OSHA 10 or 30, union, the work you want, your lowest pay, and how far you'll drive. Answer short, the way you'd talk. Say "skip" to skip one. You can stop and pick up later by typing `start my interview` again.
+
+Your answers go into `master-resume.md` in your words. Open it any time to check or fix it.
+
+## 4. Schedule the three tasks
+
+For each task below:
+1. In the Claude app, select **Scheduled** in the left sidebar. (Don't see it? Go to claude.ai/scheduled-task.)
+2. Select **New task**, then **Set up manually**.
+3. Fill in the fields as shown. For the folder, pick your **Agent Search** folder every time.
+4. Save.
+
+**Approval mode:** pick **Auto** so the morning runs don't stop to ask you before searching the web. The skills never apply, sign in or contact anyone, whatever the mode. If you'd rather approve each step, pick **Manual** and check in on the runs.
+
+### Task 1: Morning leads
+- **Task name:** `Agent Search: morning leads`
+- **How often:** On weekdays (early morning, if you can pick a time)
+- **Folder:** Agent Search
+- **Prompt:** copy this:
+```
+Run the agent-search morning-leads skill on this folder. Read master-resume.md and tracker.csv, find up to 8 live leads that fit, add them to tracker.csv and write today's list to the leads folder. Don't apply, sign in or contact anyone. Nobody is watching this run, so don't wait for answers.
+```
+
+### Task 2: Gap questions
+- **Task name:** `Agent Search: gap questions`
+- **How often:** Daily
+- **Folder:** Agent Search
+- **Prompt:** copy this:
+```
+Run the agent-search gap-questions skill on this folder. First file any answers I wrote in gap-questions.md into master-resume.md, then add up to 3 new questions for today. Nobody is watching this run, so don't wait for answers.
+```
+
+### Task 3: Friday review
+- **Task name:** `Agent Search: Friday review`
+- **How often:** Weekly, on Friday
+- **Folder:** Agent Search
+- **Prompt:** copy this:
+```
+Run the agent-search weekly-review skill on this folder. Count this week from tracker.csv, list follow-ups that are due, suggest one change for next week, and save it to the reviews folder. Don't contact anyone or delete anything.
+```
+
+Each run shows up as its own task, so you can read what it did.
+
+## 5. Your day
+
+- **Morning:** open today's morning leads run, or `leads/<today>.md`. Pick the ones you like.
+- **Draft:** in a Cowork task on your folder, type `draft 1 and 3` (the numbers from today's list). You get a resume, a short letter and a call script for each in `applications/`. Check the "Questions before you send" part, then apply or call yourself.
+- **Log it:** type `I applied to 1` or `I called 3`. Claude marks it in the tracker and sets a follow-up a week out.
+- **Gap questions:** open `gap-questions.md` and type your answers under each question. The next run files them. Or type `gap questions` in a task and answer there.
+- **Friday:** read the review, make the follow-up calls.
+
+## Using a Claude project instead (no scheduling)
+
+If you'd rather work in a regular Claude project: add the plugin (step 1), create a project, add the three files from the `templates` folder to the project's files, and paste [PROJECT-INSTRUCTIONS.md](PROJECT-INSTRUCTIONS.md) into the project's instructions. Everything works when you ask for it, but nothing runs on a schedule, and Claude hands you updated files to download and replace in the project, because it can't save there itself.
+
+## If something goes wrong
+
+- **The skills don't show up:** in a task, type `/` and look for `agent-search`. If it's not there, check **Customize > Plugins** and that Agent Search is turned on.
+- **A morning run didn't happen:** your computer was asleep or the Claude app was closed. Open **Scheduled** and run it by hand.
+- **It asks for the interview first:** the "What I'm looking for" part of `master-resume.md` is empty. Do step 3.
+- **A lead was closed or wrong:** mark it `Passed` in the Status column, or tell Claude "pass on 2". It won't come back.
+
+## Tell us how it went
+
+After your first week, please fill out the 3-minute survey: **[SURVEY LINK GOES HERE]**
