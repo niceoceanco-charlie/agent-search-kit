@@ -14,12 +14,12 @@ About 20 minutes. Have your resume handy (PDF or Word). You'll copy and paste th
 Use **one** of these.
 
 **A. From the zip file** (`agent-search.zip`, inside the download)
-1. In the Claude app, open **Customize**, then **Plugins**.
+1. In the Claude desktop app, click your name (bottom left), then **Settings**, then **Plugins**.
 2. Select **Add**, then **Upload plugin**.
 3. Pick `agent-search.zip` from the folder you downloaded. Don't unzip that file.
 
 **B. From GitHub**
-1. In the Claude app, open **Customize**, then **Plugins**.
+1. In the Claude desktop app, click your name (bottom left), then **Settings**, then **Plugins**.
 2. Select **Add**, then **Add marketplace**.
 3. Type: `niceoceanco-charlie/agent-search-kit`
 4. Open **Discover**, select **Agent Search**, then **Add**.
@@ -96,7 +96,7 @@ If you'd rather work in a regular Claude project: add the plugin (step 1), creat
 
 ## If something goes wrong
 
-- **The skills don't show up:** in a task, type `/` and look for `agent-search`. If it's not there, check **Customize > Plugins** and that Agent Search is turned on.
+- **The skills don't show up:** in a task, type `/` and look for `agent-search`. If it's not there, check **your name (bottom left) > Settings > Plugins** and that Agent Search is turned on.
 - **A morning run didn't happen:** your computer was asleep or the Claude app was closed. Open **Scheduled** and run it by hand.
 - **It asks for your resume first:** `master-resume.md` is empty or "What I'm looking for" is blank. Do step 3.
 - **A lead was closed or wrong:** mark it `Passed` in the Status column, or tell Claude "pass on 2". It won't come back.
