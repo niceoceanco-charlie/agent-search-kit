@@ -13,17 +13,16 @@ About 20 minutes. Have your resume handy (PDF or Word). You'll copy and paste th
 
 Use **one** of these.
 
-**A. From the zip file** (what you got if someone sent you `agent-search.zip`)
+**A. From the zip file** (`agent-search.zip`, inside the download)
 1. In the Claude app, open **Customize**, then **Plugins**.
 2. Select **Add**, then **Upload plugin**.
-3. Pick `agent-search.zip`. Don't unzip it.
+3. Pick `agent-search.zip` from the folder you downloaded. Don't unzip that file.
 
 **B. From GitHub**
 1. In the Claude app, open **Customize**, then **Plugins**.
 2. Select **Add**, then **Add marketplace**.
 3. Type: `niceoceanco-charlie/agent-search-kit`
-4. If the box asks you to connect GitHub or install the Claude GitHub App, do that. (It asks when the repository is private.)
-5. Open **Discover**, select **Agent Search**, then **Add**.
+4. Open **Discover**, select **Agent Search**, then **Add**.
 
 Either way, the plugin is saved to your Claude account, so it's there in Cowork and in chat.
 

@@ -1,12 +1,31 @@
 # Agent Search
 
-A job search that runs in your own Claude, for any kind of work.
+**Your job search, run by your own Claude. For any kind of work.**
 
-You give it your resume. It turns that into a master resume, asks a few small questions a day to fill the gaps, finds live jobs that fit each weekday morning, writes a tailored resume and letter for the jobs you pick, and looks back at your week every Friday.
+## The problem
 
-Everything is plain files in one folder you own. Nothing applies, signs in or contacts anyone for you. You send and you call.
+Looking for a job is a second full-time job. You check the same sites every day. You apply to postings that closed weeks ago. You rewrite your resume for every role. And you lose track of who you applied to and when to follow up.
 
-**Start here: [READ THIS FIRST.md](READ%20THIS%20FIRST.md)** (about 20 minutes).
+## The solution
+
+Agent Search hands that grind to your own Claude. It learns your work from your resume, finds real, still-open jobs that fit you every weekday morning, drafts a tailored resume and letter for the ones you pick, and keeps your tracker and follow-ups straight.
+
+You stay in charge. It never applies, signs in or contacts anyone for you. You decide, you send, you call.
+
+## How it works
+
+1. **Give it your resume.** It builds your master resume from it, using only facts you've confirmed.
+2. **Answer a few questions a day.** Up to 3 short ones, to fill in what your resume doesn't say.
+3. **Get leads every weekday morning.** Up to 8 jobs that fit, each one checked to be still open, each with a fit score.
+4. **Say "draft 2".** You get a resume and short letter made for that job. You apply.
+5. **Read your Friday review.** What you sent, who to follow up with, and one thing to change next week.
+
+Everything lives in one folder on your computer, as plain files you own.
+
+## Get started
+
+1. On this page, select the green **Code** button, then **Download ZIP**.
+2. Unzip it and open **READ THIS FIRST.md**. Setup takes about 20 minutes with your resume handy.
 
 ## What's inside
 
@@ -47,6 +66,7 @@ The questions are in [SURVEY.md](SURVEY.md).
 .claude-plugin/marketplace.json     lets Claude add this repo as a plugin source
 plugins/agent-search/               the plugin: manifest and six skills
 templates/                          blank master resume, tracker and gap questions
+agent-search.zip                    the plugin as one file, for Upload plugin
 PROJECT-INSTRUCTIONS.md             paste into a Claude project to use it without Cowork
 READ THIS FIRST.md  SURVEY.md
 ```
