@@ -29,7 +29,7 @@ Either way, the plugin is saved to your Claude account, so it's there in Cowork 
 ## 2. Make your folder
 
 1. On your computer, make a folder, for example **Documents/Agent Search**.
-2. In the Claude app, start a new **Cowork** task and pick that folder for it.
+2. In the Claude desktop app, open **Cowork**. (Cowork is the part of the app where Claude works with the files in a folder on your computer.) Start a new task and pick that folder for it.
 3. Type: `set up agent search`
 
 Claude makes `master-resume.md`, `tracker.csv`, `gap-questions.md` and the folders `leads`, `applications` and `reviews`.
@@ -85,7 +85,7 @@ Each run shows up as its own task, so you can read what it did.
 ## 5. Your day
 
 - **Morning:** open today's morning leads run, or `leads/<today>.md`. Pick the ones you like.
-- **Draft:** in a Cowork task on your folder, type `draft 1 and 3` (the numbers from today's list). You get a tailored resume and a short letter for each in `applications/`. Check the "Questions before you send" part, then apply or call yourself.
+- **Draft:** in a Cowork task on your folder, type `draft 1 and 3` (the numbers from today's list). You get a tailored resume and a short letter for each in `applications/`. Check `questions.md` in that job's folder first, then apply or call yourself. If you got no Word files, type `make my resume a Word file`.
 - **Log it:** type `I applied to 1` or `I called 3`. Claude marks it in the tracker and sets a follow-up a week out.
 - **Gap questions:** open `gap-questions.md` and type your answers under each question. The next run files them. Or type `gap questions` in a task and answer there.
 - **Friday:** read the review, make the follow-up calls.
@@ -103,4 +103,4 @@ If you'd rather work in a regular Claude project: add the plugin (step 1), creat
 
 ## Tell us how it went
 
-After your first week, please fill out the 3-minute survey: **[SURVEY LINK GOES HERE]**
+This is a beta. If you get stuck, call or text the person who shared it with you. We'll check in after your first week.

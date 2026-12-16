@@ -1,7 +1,5 @@
 # Agent Search beta survey
 
-Survey link: **[SURVEY LINK GOES HERE]**
-
 These are the questions for the survey form. Takes about 3 minutes. Answers go only to the person who shared Agent Search with you.
 
 ## About you

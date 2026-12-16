@@ -19,7 +19,7 @@ Each day, ask up to 3 short questions that would make the next application stron
 
 ## Step 2: pick today's questions
 
-Pick up to 3, in this order:
+Keep at most 3 open questions in total: count the ones still unanswered under "Open questions" and only add enough to reach 3. Never add a question that's already open. Pick in this order:
 
 1. Knockouts in `tracker.csv` for rows with Status Lead or Drafted that the master resume can't confirm (for example "Do you have a driver's license?", "Have you used Salesforce?", "3 years in a lead role?").
 2. Lines under "Still unknown" in `master-resume.md`.

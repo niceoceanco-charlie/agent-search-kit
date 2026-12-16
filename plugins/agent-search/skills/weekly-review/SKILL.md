@@ -27,7 +27,7 @@ Save `reviews/<YYYY-MM-DD>.md` with: one line on the week ("3 applied, 2 called,
 
 ## Report
 
-Reply with the review, under about 100 words, follow-ups first. If there are 2 or fewer files in `reviews/` (the first two weeks), end with: "This is a beta. Tell us how it's going, it takes 3 minutes: [SURVEY LINK GOES HERE]"
+Reply with the review, under about 100 words, follow-ups first. If there are 2 or fewer files in `reviews/` (the first two weeks), end with: "This is a beta. Tell the person who shared Agent Search with you how it's going, good or bad."
 
 ## Never
 

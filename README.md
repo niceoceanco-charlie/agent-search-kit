@@ -51,14 +51,12 @@ reviews/              each Friday's review
 
 ## What you need
 
-- A paid Claude plan (Pro, Max or higher) for the scheduled tasks.
+- A paid Claude plan (Pro, Max, Ultra, Team or Enterprise) for the scheduled tasks.
 - The Claude desktop app on a computer that's on and awake in the morning, because the tasks read and write your folder.
 
 ## Tell us how it went
 
-This is a beta. After your first week, please fill out the 3-minute survey: **[SURVEY LINK GOES HERE]**
-
-The questions are in [SURVEY.md](SURVEY.md).
+This is a beta. If something breaks or doesn't make sense, tell the person who shared it with you. We'll check in after your first week.
 
 ## Repo layout
 
