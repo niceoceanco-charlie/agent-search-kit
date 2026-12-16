@@ -15,15 +15,15 @@ A short, honest look at the week from the tracker, so next week goes better.
    - Drafted: folders in `applications/` made this week, one per job.
    - Applied or Called (Applied date this week).
    - Answers: rows with Status Interview, Offer or Rejected and Last change this week, or Notes that mention a reply.
-3. Follow-ups due: rows with Status Applied or Called whose Follow-up date is today or earlier, or Applied 7 or more days ago with no Follow-up. List each with company, role and what to do (call the shop, send a short check-in, ask the local).
+3. Follow-ups due: rows with Status Applied or Called whose Follow-up date is today or earlier, or Applied 7 or more days ago with no Follow-up. List each with company, role and what to do (a short check-in email, a call, a note to someone who works there).
 4. Stale leads: rows with Status Lead whose Last change is more than 14 days ago (or blank). Offer to mark them Passed. Change nothing until they say so.
-5. What worked: which Source, ATS and kind of work (posting, shop call, union local) led to answers, this week and overall. With fewer than 10 applications total, say it's too early to tell.
-6. One change for next week, with the reason from their own numbers. Examples: "Call 3 shops instead of applying online, since your 2 answers both came from calls." or "Answer the OSHA 30 question, it's blocked 4 leads."
+5. What worked: which Source, ATS and way of applying (online form, email, call, referral) led to answers, this week and overall. With fewer than 10 applications total, say it's too early to tell.
+6. One change for next week, with the reason from their own numbers. Examples: "Reach out to someone at 3 companies before applying, since your 2 answers both came from people." or "Answer the license question, it's blocked 4 leads."
 7. Gaps: how many lines are under "Still unknown" in the master resume, and the one that blocks the most leads.
 
 ## Write it down
 
-Save `reviews/<YYYY-MM-DD>.md` with: one line on the week ("3 applied, 2 shops called, 1 answer"), follow-ups due as a numbered list, the one change, and the blocking gap. Set Follow-up dates in `tracker.csv` for rows that had none (Applied plus 7 days), with Last change today. Change no other fields. In a project with no folder, hand over both files.
+Save `reviews/<YYYY-MM-DD>.md` with: one line on the week ("3 applied, 2 called, 1 answer"), follow-ups due as a numbered list, the one change, and the blocking gap. Set Follow-up dates in `tracker.csv` for rows that had none (Applied plus 7 days), with Last change today. Change no other fields. In a project with no folder, hand over both files.
 
 ## Report
 

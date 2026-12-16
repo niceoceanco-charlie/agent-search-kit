@@ -21,9 +21,9 @@ Each day, ask up to 3 short questions that would make the next application stron
 
 Pick up to 3, in this order:
 
-1. Knockouts in `tracker.csv` for rows with Status Lead or Drafted that the master resume can't confirm (for example "OSHA 30?", "valid PA license?", "3 years finish work?").
+1. Knockouts in `tracker.csv` for rows with Status Lead or Drafted that the master resume can't confirm (for example "Do you have a driver's license?", "Have you used Salesforce?", "3 years in a lead role?").
 2. Lines under "Still unknown" in `master-resume.md`.
-3. Facts that would make a resume line concrete: a number (square feet, units, crew size), a material, a date range, a machine.
+3. Facts that would make a resume line concrete: a number (people, customers, dollars, time saved, size), a date range, a tool, a result.
 4. A draft under "Drafts waiting for me" they haven't said yes to: ask "keep, change or cut?"
 
 Each question is one line, answerable in a few words, about their own work. Never ask about health, family, immigration status, criminal record or age.

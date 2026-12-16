@@ -1,12 +1,12 @@
 {
   "name": "agent-search-kit",
-  "description": "Agent Search: a job search run by Claude for people in the building trades.",
+  "description": "Agent Search: a job search run in your own Claude.",
   "owner": { "name": "Nice Ocean Co" },
   "plugins": [
     {
       "name": "agent-search",
       "source": "./plugins/agent-search",
-      "description": "Builds your master resume by interview, asks a few gap questions a day, finds live carpentry and woodworking leads each morning, drafts applications and phone scripts, and reviews your week."
+      "description": "Builds your master resume from your resume, asks a few gap questions a day, finds live job leads each morning, drafts applications, and reviews your week."
     }
   ]
 }

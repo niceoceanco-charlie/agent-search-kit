@@ -19,12 +19,12 @@ Everything Agent Search knows lives in plain files in the folder the person pick
    - `gap-questions.md`: copy from `templates/gap-questions.md`.
    - Folders `leads/`, `applications/` and `reviews/`.
 3. If you can't read the templates, write the files from the headings in this skill's templates as best you can, and say so.
-4. Tell the person in two or three lines what's there, and that the next step is the interview: "Say *start my interview* and I'll ask about your work, one question at a time."
+4. Tell the person in two or three lines what's there, and that the next step is their resume: "Drop your resume (PDF or Word) into this folder and say *build my master resume*."
 
 ## Folder layout
 
 ```
-master-resume.md      facts about you, in your words (the source for everything)
+master-resume.md      facts about you, from your resume and your answers
 tracker.csv           every lead and application, one row each
 gap-questions.md      today's questions and your answers
 leads/2026-12-16.md   each morning's lead list
@@ -36,12 +36,12 @@ reviews/2026-12-18.md each Friday's review
 
 | Column | What goes in it |
 |---|---|
-| Company | Employer or shop name |
-| Role | Job title as posted, or "Call the shop" for a shop with no posting |
-| Link | The employer's own page for the job, or the shop's site |
-| ATS | How you apply: Indeed Apply, the company's own form, email, phone, walk-in, union hall, or the system's name (Workday, BambooHR...) |
-| Source | Where the lead came from: Indeed, company site, union local, word of mouth, morning leads <date> |
-| Knockouts | Must-haves the posting lists that could screen you out: license, OSHA 30, own truck, years, drug test |
+| Company | Employer name |
+| Role | Job title as posted, or "Call them" for an employer with no posting |
+| Link | The employer's own page for the job, or its site |
+| ATS | How you apply: the hiring system's name (Workday, Greenhouse, Lever...), Indeed Apply, LinkedIn Easy Apply, email, phone or walk-in |
+| Source | Where the lead came from: company site, Indeed, LinkedIn, a referral, morning leads <date> |
+| Knockouts | Must-haves the posting lists that could screen you out: a license, a degree, years, a tool, a background check |
 | Status | Lead, Drafted, Applied, Called, Interview, Offer, Rejected, Passed |
 | Applied | Date you applied or called (YYYY-MM-DD) |
 | Follow-up | Date to check back (YYYY-MM-DD), usually 7 days after Applied |

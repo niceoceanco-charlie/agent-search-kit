@@ -1,32 +1,32 @@
 # Agent Search
 
-A job search that runs in your own Claude, built for carpenters, woodworkers and crew work.
+A job search that runs in your own Claude, for any kind of work.
 
-It builds your master resume by asking you about your work, asks a few small questions a day to fill the gaps, finds live jobs near you each weekday morning, writes a resume, a short letter and a phone script for the jobs you pick, and looks back at your week every Friday.
+You give it your resume. It turns that into a master resume, asks a few small questions a day to fill the gaps, finds live jobs that fit each weekday morning, writes a tailored resume and letter for the jobs you pick, and looks back at your week every Friday.
 
 Everything is plain files in one folder you own. Nothing applies, signs in or contacts anyone for you. You send and you call.
 
-**Start here: [SETUP.md](SETUP.md)** (about 20 minutes).
+**Start here: [READ THIS FIRST.md](READ%20THIS%20FIRST.md)** (about 20 minutes).
 
 ## What's inside
 
 | Skill | What it does | When |
 |---|---|---|
 | setup-folder | Makes your master resume, tracker and gap questions files | Once |
-| interview | Asks about your trade and work, one question at a time, and writes your master resume | Once, then whenever you want |
+| master-resume | Reads your resume, builds your master resume from it, and asks the few things a resume doesn't say (roles you want, lowest pay, where you'll work) | Once, then when you have a new resume |
 | gap-questions | Asks up to 3 short questions a day about what your resume can't answer yet, and files your answers | Every day |
-| morning-leads | Finds up to 8 live jobs that fit: contractors, millwork and cabinet shops, scene shops, union locals, Indeed. Skips anything already in your tracker | Weekday mornings |
-| draft-application | Writes a one-page resume, a short letter and a call script for a job you pick | When you say "draft 2" |
+| morning-leads | Finds up to 8 live jobs that fit: company career pages, hiring systems like Greenhouse and Workday, Indeed, and other places your field hires. Skips anything already in your tracker | Weekday mornings |
+| draft-application | Writes a tailored resume and a short letter for a job you pick (plus a call script when the employer hires by phone) | When you say "draft 2" |
 | weekly-review | Counts your week, lists follow-ups due, suggests one change | Fridays |
 
 ## Your folder
 
 ```
-master-resume.md      facts about you, in your words
+master-resume.md      facts about you, from your resume and your answers
 tracker.csv           every lead and application (opens in Excel, Numbers or Google Sheets)
 gap-questions.md      today's questions; type answers under them
 leads/                each morning's list
-applications/         resume, letter and call script for each job
+applications/         resume and letter for each job
 reviews/              each Friday's review
 ```
 
@@ -48,5 +48,5 @@ The questions are in [SURVEY.md](SURVEY.md).
 plugins/agent-search/               the plugin: manifest and six skills
 templates/                          blank master resume, tracker and gap questions
 PROJECT-INSTRUCTIONS.md             paste into a Claude project to use it without Cowork
-SETUP.md  SURVEY.md
+READ THIS FIRST.md  SURVEY.md
 ```

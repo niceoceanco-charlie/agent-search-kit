@@ -1,6 +1,6 @@
 # Set up Agent Search
 
-About 20 minutes, then the 15-minute interview. You'll copy and paste three short prompts. That's it.
+About 20 minutes. Have your resume handy (PDF or Word). You'll copy and paste three short prompts. That's it.
 
 **What you need**
 - A paid Claude plan: Pro, Max, Ultra, Team or Enterprise. Scheduled tasks don't run on the free plan.
@@ -35,13 +35,14 @@ Either way, the plugin is saved to your Claude account, so it's there in Cowork 
 
 Claude makes `master-resume.md`, `tracker.csv`, `gap-questions.md` and the folders `leads`, `applications` and `reviews`.
 
-## 3. Do the interview
+## 3. Add your resume
 
-In the same task, type: `start my interview`
+1. Copy your resume (PDF or Word) into your **Agent Search** folder.
+2. In the same task, type: `build my master resume`
 
-Claude asks 15 short questions, one at a time. First your name, phone and email for the top of your resume, then your work history, the work you're proudest of, tools and machines, cards like OSHA 10 or 30, union, the work you want, your lowest pay, and how far you'll drive. Answer short, the way you'd talk. Say "skip" to skip one. You can stop and pick up later by typing `start my interview` again.
+Claude reads your resume and copies everything into `master-resume.md`. Then it asks about six short questions a resume doesn't answer: the roles you want, full-time or contract, your lowest pay, remote or on-site and how far you'll commute, when you can start, and anything that rules a job out. Say "skip" to skip one.
 
-Your answers go into `master-resume.md` in your words. Open it any time to check or fix it.
+Open `master-resume.md` any time to check or fix it. Got a newer resume later? Drop it in the folder and type `build my master resume` again.
 
 ## 4. Schedule the three tasks
 
@@ -85,7 +86,7 @@ Each run shows up as its own task, so you can read what it did.
 ## 5. Your day
 
 - **Morning:** open today's morning leads run, or `leads/<today>.md`. Pick the ones you like.
-- **Draft:** in a Cowork task on your folder, type `draft 1 and 3` (the numbers from today's list). You get a resume, a short letter and a call script for each in `applications/`. Check the "Questions before you send" part, then apply or call yourself.
+- **Draft:** in a Cowork task on your folder, type `draft 1 and 3` (the numbers from today's list). You get a tailored resume and a short letter for each in `applications/`. Check the "Questions before you send" part, then apply or call yourself.
 - **Log it:** type `I applied to 1` or `I called 3`. Claude marks it in the tracker and sets a follow-up a week out.
 - **Gap questions:** open `gap-questions.md` and type your answers under each question. The next run files them. Or type `gap questions` in a task and answer there.
 - **Friday:** read the review, make the follow-up calls.
@@ -98,7 +99,7 @@ If you'd rather work in a regular Claude project: add the plugin (step 1), creat
 
 - **The skills don't show up:** in a task, type `/` and look for `agent-search`. If it's not there, check **Customize > Plugins** and that Agent Search is turned on.
 - **A morning run didn't happen:** your computer was asleep or the Claude app was closed. Open **Scheduled** and run it by hand.
-- **It asks for the interview first:** the "What I'm looking for" part of `master-resume.md` is empty. Do step 3.
+- **It asks for your resume first:** `master-resume.md` is empty or "What I'm looking for" is blank. Do step 3.
 - **A lead was closed or wrong:** mark it `Passed` in the Status column, or tell Claude "pass on 2". It won't come back.
 
 ## Tell us how it went

@@ -5,8 +5,8 @@ Survey link: **[SURVEY LINK GOES HERE]**
 These are the questions for the survey form. Takes about 3 minutes. Answers go only to the person who shared Agent Search with you.
 
 ## About you
-1. What's your trade, and how many years have you done it?
-2. How did you look for work before Agent Search? (word of mouth, Indeed, union hall, walking into shops, other)
+1. What kind of work are you looking for?
+2. How did you look for work before Agent Search? (job boards, LinkedIn, company sites, people you know, other)
 3. How comfortable are you with apps like Claude? (1 = never used one, 5 = use them daily)
 
 ## Setup
@@ -15,11 +15,11 @@ These are the questions for the survey form. Takes about 3 minutes. Answers go o
 6. Did the three scheduled tasks run on their own? (yes / some / no / not sure)
 
 ## The parts
-7. The interview: did the master resume sound like you? (1 to 5)
+7. Master resume: did it get your resume right? (1 to 5) Anything missing or wrong?
 8. Gap questions: were they worth answering? (1 to 5) Too many, too few, or about right?
 9. Morning leads: how many were real jobs you'd consider? (most / some / few / none)
 10. Did any lead turn out closed, too far, or under your pay?
-11. Drafts: did you send a resume or letter it wrote? Did you use a call script?
+11. Drafts: did you send a resume or letter it wrote? What did you have to change?
 12. Weekly review: did it tell you something you didn't know?
 
 ## Results

@@ -1,50 +1,45 @@
 # Master resume
 
-The one place for facts about me and my work. Every resume, letter and phone script is built from this file, and nothing goes on one that isn't here.
+The one place for facts about me and my work. Every resume and letter is built from this file, and nothing goes on one that isn't here.
 
 Rules for Claude:
-- Only "Confirmed by me" lines are facts. Write them in my words, with the date I said them.
+- "Confirmed by me" lines are facts: taken from my own resume, or told to you by me. Each ends with its source and date: `(from my resume <date>)` or `(confirmed <date>)`.
 - "Drafts waiting for me" are your wording. They never go on a resume until I say yes and you move them up.
 - Never delete a confirmed line. If I correct one, change it and add "(changed <date>)".
 - No other person's name goes in this file.
 
-## Contact (top of every resume)
+## Contact
 - Name:
 - Phone:
 - Email:
-- Town:
+- Location:
+- Links (LinkedIn, portfolio):
 
 ## What I'm looking for
 <!-- Search settings. Morning leads reads this section. -->
-- Trade and kinds of work I want:
-- Work I won't take:
-- Full-time, contract or either:
+- Roles I want:
+- Roles or work I won't take:
+- Full-time, part-time, contract or any:
 - Lowest pay I'll take:
-- Where I live (town or neighborhood):
-- How far I'll drive:
-- Union, non-union or both:
+- Where I'll work (remote, hybrid, on-site, which areas):
+- How far I'll commute:
 - When I can start:
+- Anything else that rules a job in or out:
 
 ## Confirmed by me
 
-### Trade and years
-<!-- Total years in the trade, and years in each kind of work (finish, cabinet, framing...). Never mix the two. -->
-
-### Union
-
 ### Summary
-<!-- Only a summary I said yes to. -->
 
 ### Work history
-<!-- One line per job: company or crew | what I did | from to -->
+<!-- One line per job: employer | title | from to, then what I did and achieved. -->
 
-### Projects
+### Projects and results
 
-### Tools and machines
+### Skills and tools
 
-### Certifications and cards
+### Certifications and licenses
 
-### Licenses, truck and tools
+### Education
 
 ### Other
 
