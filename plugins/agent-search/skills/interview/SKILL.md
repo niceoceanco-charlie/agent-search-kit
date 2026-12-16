@@ -15,8 +15,9 @@ You're interviewing someone who works with their hands, usually carpentry or woo
 
 ## The questions
 
-Ask in this order. Ask one, wait, then ask the next. When an answer is thin, ask one follow-up at most (a size, a date, a material, how many people they led), then move on.
+Ask in this order. Ask one, wait, then ask the next. Start with question 0. When an answer is thin, ask one follow-up at most (a size, a date, a material, how many people they led), then move on.
 
+0. Name, phone and email for the top of your resume? And the town you live in. (Goes under "Contact".)
 1. What's your trade? Say it the way you would on a job site.
 2. How many years have you done this work?
 3. Where have you worked? Company or crew, what you did, about when. Start with the most recent.
@@ -32,6 +33,25 @@ Ask in this order. Ask one, wait, then ask the next. When an answer is thin, ask
 13. When can you start?
 14. Anything else a boss should know? Leading a crew, reading blueprints, estimating, languages, a gap in work you want explained well.
 
+## Where each answer goes
+
+| Question | Section in master-resume.md |
+|---|---|
+| 0 | Contact |
+| 1, 2 | Trade and years (also "Trade and kinds of work I want") |
+| 3 | Work history: one line per job, `company or crew | what I did | from to` |
+| 4 | Projects |
+| 5 | Tools and machines |
+| 6 | Certifications and cards |
+| 7 | Union, and "Union, non-union or both" |
+| 8 | Licenses, truck and tools |
+| 9 | "Trade and kinds of work I want" and "Work I won't take" |
+| 10, 11, 13 | The matching lines under "What I'm looking for" |
+| 12 | "Where I live" and "How far I'll drive" (two lines) |
+| 14 | Other |
+
+Keep years straight: total years in the trade are not the same as years in one kind of work. Work them out from the dates in Work history, never round up, tag them "(from your dates)" instead of "confirmed", and ask once whether they're right.
+
 ## Saving answers
 
 - After each answer, write it into the right section of `master-resume.md` under "Confirmed by me" or "What I'm looking for", in their words, ending with `(confirmed <YYYY-MM-DD>)`. Fix spelling, nothing else.
@@ -44,7 +64,7 @@ Ask in this order. Ask one, wait, then ask the next. When an answer is thin, ask
 
 1. Draft a 2 to 3 line summary for the top of a resume from their answers and put it under "Drafts waiting for me". Show it and ask: keep, change or cut?
 2. Tell them in two or three lines what's saved, how many questions are left under "Still unknown", and that from here a few gap questions a day fill the rest.
-3. If they haven't set up the scheduled tasks yet, point them to SETUP.md, step 4.
+3. Ask whether they've set up the three scheduled tasks. If not, show the steps and prompts from the setup-folder skill's "The three scheduled tasks" section.
 
 ## Never
 

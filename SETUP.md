@@ -39,7 +39,7 @@ Claude makes `master-resume.md`, `tracker.csv`, `gap-questions.md` and the folde
 
 In the same task, type: `start my interview`
 
-Claude asks 14 questions about your trade, one at a time: your work history, the work you're proudest of, tools and machines, cards like OSHA 10 or 30, union, the work you want, your lowest pay, and how far you'll drive. Answer short, the way you'd talk. Say "skip" to skip one. You can stop and pick up later by typing `start my interview` again.
+Claude asks 15 short questions, one at a time. First your name, phone and email for the top of your resume, then your work history, the work you're proudest of, tools and machines, cards like OSHA 10 or 30, union, the work you want, your lowest pay, and how far you'll drive. Answer short, the way you'd talk. Say "skip" to skip one. You can stop and pick up later by typing `start my interview` again.
 
 Your answers go into `master-resume.md` in your words. Open it any time to check or fix it.
 

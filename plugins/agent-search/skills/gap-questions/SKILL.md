@@ -12,9 +12,9 @@ Each day, ask up to 3 short questions that would make the next application stron
 1. Read `gap-questions.md` and `master-resume.md` (setup-folder says where they live).
 2. For each question under "Open questions" that has an answer written under it, or that the person answered in this conversation:
    - Write the answer into the right section of `master-resume.md` under "Confirmed by me", in their words, ending with `(confirmed <YYYY-MM-DD>)`.
-   - Remove the matching line from "Still unknown".
+   - Remove the matching line from "Still unknown". If they answered only part of it, keep the unanswered part there as its own short line.
    - Move the question and answer to "Answered" in `gap-questions.md` with the date.
-   - "Skip" moves it to Answered as skipped. Don't ask it again for 30 days.
+   - "Skip" moves it to Answered as skipped, and removes the line from "Still unknown" too, with `(skipped <date>)` noted in Answered. Don't ask it again for 30 days.
 3. Trim "Answered" entries older than 30 days.
 
 ## Step 2: pick today's questions

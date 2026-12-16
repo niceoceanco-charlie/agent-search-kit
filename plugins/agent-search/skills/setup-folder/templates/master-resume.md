@@ -8,6 +8,12 @@ Rules for Claude:
 - Never delete a confirmed line. If I correct one, change it and add "(changed <date>)".
 - No other person's name goes in this file.
 
+## Contact (top of every resume)
+- Name:
+- Phone:
+- Email:
+- Town:
+
 ## What I'm looking for
 <!-- Search settings. Morning leads reads this section. -->
 - Trade and kinds of work I want:
@@ -21,7 +27,13 @@ Rules for Claude:
 
 ## Confirmed by me
 
+### Trade and years
+<!-- Total years in the trade, and years in each kind of work (finish, cabinet, framing...). Never mix the two. -->
+
+### Union
+
 ### Summary
+<!-- Only a summary I said yes to. -->
 
 ### Work history
 <!-- One line per job: company or crew | what I did | from to -->
